@@ -231,7 +231,11 @@
       });
     }
 
-    /* quick view */
+    render();
+  }
+
+  /* ---------- Quick view modal (available on every page with product cards) ---------- */
+  function initQuickView() {
     const modal = $('#productModal');
     if (!modal) return;
 
@@ -251,7 +255,8 @@
       modal.classList.add('is-open');
       modal.setAttribute('aria-hidden', 'false');
       document.body.classList.add('is-locked');
-      $('.modal__close', modal).focus();
+      const closeBtn = $('.modal__close', modal);
+      if (closeBtn) closeBtn.focus();
       modal.dataset.open = product.id;
     }
 
@@ -259,7 +264,9 @@
       modal.classList.remove('is-open');
       modal.setAttribute('aria-hidden', 'true');
       document.body.classList.remove('is-locked');
+      const opener = $('[data-view="' + modal.dataset.open + '"]');
       modal.dataset.open = '';
+      if (opener) opener.focus();
     }
 
     document.addEventListener('click', (e) => {
@@ -269,14 +276,12 @@
         if (product) openModal(product);
         return;
       }
-      if (e.target.closest('[data-close-modal]')) closeModal();
+      if (e.target.closest('[data-close-modal]') || e.target === modal) closeModal();
     });
 
     document.addEventListener('keydown', (e) => {
       if (e.key === 'Escape' && modal.classList.contains('is-open')) closeModal();
     });
-
-    render();
   }
 
   /* ---------- Contact form → WhatsApp ---------- */
@@ -385,6 +390,7 @@
     initCategories();
     initFeatured();
     initCatalogue();
+    initQuickView();
     initProductOptions();
     initEnquiryForm();
     initSiteBindings();
