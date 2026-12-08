@@ -451,6 +451,7 @@ strong { color: var(--ink); font-weight: 700; }
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   background: #fff;
+  border: 1px solid var(--line);
   border-radius: var(--radius-lg);
   box-shadow: var(--shadow-md);
   overflow: hidden;
