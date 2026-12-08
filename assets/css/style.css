@@ -777,6 +777,18 @@ strong { color: var(--ink); font-weight: 700; }
   transition: transform .3s var(--ease), border-color .3s var(--ease), background .3s var(--ease);
 }
 .value-card:hover { transform: translateY(-5px); border-color: rgba(240, 180, 41, .45); background: rgba(255, 255, 255, .07); }
+
+.value-card--light {
+  background: #fff;
+  border-color: var(--line);
+  box-shadow: var(--shadow-xs);
+}
+.value-card--light:hover { background: #fff; border-color: #cfe0f3; box-shadow: var(--shadow-md); }
+.value-card--light h3 { color: var(--ink); }
+.value-card--light p { color: var(--muted); }
+.value-card--light .value-card__icon { background: var(--blue-100); color: var(--blue-700); }
+
+.value-grid--3 { grid-template-columns: repeat(3, 1fr); }
 .value-card__icon {
   display: grid;
   place-items: center;
