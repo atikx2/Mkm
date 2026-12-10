@@ -56,6 +56,7 @@ html {
   scroll-behavior: smooth;
   scroll-padding-top: calc(var(--header-h) + 18px);
   -webkit-text-size-adjust: 100%;
+  overflow-x: hidden;
   overflow-x: clip;
 }
 
@@ -69,6 +70,7 @@ body {
   color: var(--body);
   background: var(--white);
   -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
   overflow-x: clip;
 }
 
@@ -1575,7 +1577,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   .admin-fab, .admin-mobile { display: none; }
 
   /* keep every block inside the viewport on phones */
-  html, body { width: 100%; max-width: 100%; overflow-x: hidden; }
+  html, body { width: 100%; max-width: 100%; overflow-x: hidden; overflow-x: clip; }
   .container { max-width: 100%; }
   .hero, .hero__inner, .ticker, .feature-strip, .section, .page-hero,
   .toolbar, .footer, .mobile-nav, .topbar, .header { max-width: 100%; }
