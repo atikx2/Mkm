@@ -245,12 +245,31 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 
 .btn--primary { background: linear-gradient(135deg, #0b53ae, var(--blue-bright)); }
 .btn--wa {
-  background: linear-gradient(135deg, var(--wa-dark), #2fdc73);
-  box-shadow: 0 10px 24px -16px rgba(23, 163, 74, 1);
-  color: #05301a;
+  background: linear-gradient(135deg, #0b7f41 0%, #14a251 55%, #18b45a 100%);
+  box-shadow: 0 12px 26px -16px rgba(9, 110, 55, .95), inset 0 1px 0 rgba(255, 255, 255, .16);
+  color: #fff;
+  text-shadow: 0 1px 1px rgba(4, 46, 24, .22);
 }
-.btn--wa:hover { color: #05301a; box-shadow: 0 18px 32px -18px rgba(23, 163, 74, 1); }
-.btn--wa svg { width: 19px; height: 19px; }
+.btn--wa:hover {
+  color: #fff;
+  background: linear-gradient(135deg, #0a7539 0%, #16ab56 55%, #1ec263 100%);
+  box-shadow: 0 18px 34px -16px rgba(9, 110, 55, 1), inset 0 1px 0 rgba(255, 255, 255, .2);
+}
+.btn--wa svg {
+  width: 19px;
+  height: 19px;
+  color: #fff;
+  transform-origin: 50% 50%;
+  animation: waIconPulse 2.8s var(--ease) infinite;
+  will-change: transform, filter;
+}
+.btn--wa:hover svg, .btn--wa:focus-visible svg { animation-duration: 1.4s; }
+
+@keyframes waIconPulse {
+  0%, 100% { transform: scale(1); filter: drop-shadow(0 0 0 rgba(255, 255, 255, 0)); }
+  40% { transform: scale(1.14); filter: drop-shadow(0 0 7px rgba(255, 255, 255, .8)); }
+  62% { transform: scale(1.02); filter: drop-shadow(0 0 2px rgba(255, 255, 255, .25)); }
+}
 
 .btn--ghost {
   background: rgba(255, 255, 255, .08);
