@@ -1,119 +1,148 @@
-# MKM Trading Company — Website
+# MKM Trading Company — Website + Admin Panel
 
-A fast, static, professional website for **MKM Trading Company** (Dhaka, Bangladesh) —
-importer & supplier of overhead cranes, hoists, lifting equipment, crane accessories,
-motors and genuine spare parts since 2009.
+A fast, static website for **MKM Trading Company** (Dhaka) — importer & supplier of
+overhead cranes, hoists, lifting equipment, crane accessories, motors and genuine spare
+parts since 2009.
 
-**Ordering happens on WhatsApp — by design.** There is no cart, no checkout, no online
-payment and **no price displayed anywhere**. Every product card, every call-to-action and
-the contact form open WhatsApp with a pre-written message, so the visitor only has to
-press *Send*.
+**Orders happen on WhatsApp — by design.** There is no cart, no checkout, no online
+payment and **no price displayed anywhere**. Every product card has a green
+**Order Now** button that opens WhatsApp with the product name and reference code
+already written, and the floating buttons keep WhatsApp + Call one tap away.
+
+All content — logo, products, categories, contact details, hero copy and SEO — is
+managed from a built-in **admin panel** at `/admin/`.
 
 ---
 
-## ⚡️ শুরুতেই যা বদলাতে হবে (Quick start)
+## ⚡️ প্রথম কাজগুলো (Quick start)
 
-পুরো ওয়েবসাইটের ফোন, WhatsApp নম্বর, ইমেইল, ঠিকানা — সবই একটিমাত্র ফাইলে:
-`assets/js/site.js` (উপরে `SITE` অংশ)।
+### 1. WhatsApp নম্বর বসান
 
-1. `assets/js/site.js` খুলুন।
-2. `whatsapp: '8801000000000'` — এখানে আপনার **আসল WhatsApp নম্বর** দিন।
-   শুধু সংখ্যা, দেশের কোড সহ, `+` বা স্পেস ছাড়া। উদাহরণ: `8801712345678`
-   (বাংলাদেশের ০১৭… নম্বরের শুরুতে `0` বাদ দিয়ে `880` বসবে)।
-3. `phoneDisplay` — যে নম্বরটি ওয়েবসাইটে দেখা যাবে (যেমন `+880 1712-345678`)।
-4. `email`, `address`, `hours`, `facebook` — আপনার তথ্য দিয়ে বদলান।
-5. সেভ করলেই সব পেজে নতুন তথ্য দেখাবে।
+দুটো উপায়:
 
-> বর্তমানে নম্বরটি **প্লেসহোল্ডার** (`8801000000000`), তাই WhatsApp বাটনে ক্লিক করলে
-> ভুল নম্বরে যাবে। আসল নম্বর বসালেই সব বাটন কাজ করবে।
+- **অ্যাডমিন প্যানেল দিয়ে (সহজ):** `আপনার-সাইট/admin/` খুলুন → GitHub token দিয়ে connect করুন →
+  **Contact & WhatsApp** → নম্বর বসিয়ে **Publish changes**।
+- **ফাইল এডিট করে:** `data/content.json` → `settings.whatsapp` এবং `settings.phoneDisplay`
+  বদলে commit করুন।
+
+`whatsapp`-এ শুধু সংখ্যা, দেশের কোড সহ, `+` বা স্পেস ছাড়া — যেমন `8801712345678`
+(বাংলাদেশের `017…` নম্বরের শুরুতে `0` বাদ দিয়ে `880` বসবে)।
+
+> এখন নম্বরটি **প্লেসহোল্ডার** (`8801000000000`), তাই বাটনগুলো আসল নম্বর বসানো পর্যন্ত
+> ভুল জায়গায় যাবে। অ্যাডমিন ড্যাশবোর্ডের “Site health” এই কাজটি মনে করিয়ে দেবে।
+
+### 2. GitHub Pages চালু করুন
+
+Repository → **Settings → Pages → Deploy from a branch** → Branch: `main`
+(বা প্রিভিউর জন্য এই branch), folder: **/ (root)** → **Save**।
+লিংক হবে: `https://<username>.github.io/<repo>/`
+
+---
+
+## 🛠 Admin panel
+
+`https://<your-site>/admin/`
+
+| Section | What you control |
+|---|---|
+| **Dashboard** | Site health checks, stats, quick links, publish |
+| **Products** | Add / edit / delete products, badge, “featured on home”, photo upload, specifications |
+| **Categories** | Add / edit / delete the 8 product divisions (image, name, blurb) |
+| **Branding & logo** | Header logo, footer logo, favicon, hero photo — upload straight from the panel |
+| **Contact & WhatsApp** | WhatsApp number, phone, e-mail, address, hours, Facebook, map text, Order Now label |
+| **Home page** | Hero badge, headline, gold highlight, intro text, buttons, bullet points, the four statistics |
+| **SEO & sharing** | Per-page titles & descriptions, keywords, share image, Google Analytics ID |
+| **Backup** | Download `content.json`, restore a backup, reset connection |
+
+**Publishing.** Nothing appears on the live site until you press **Publish changes**.
+The panel commits `data/content.json` to the branch via the GitHub API; GitHub Pages
+rebuilds in about a minute. Uploaded images are committed immediately and are only used
+by the page once you publish the content that references them.
+
+**Signing in.** Create a *fine-grained personal access token* on GitHub
+(Settings → Developer settings → Fine-grained tokens) with:
+
+- Repository access: **Only select repositories** → this repository
+- Repository permissions → **Contents: Read and write**
+
+Paste it into the admin login. The token is kept in `sessionStorage` (or
+`localStorage` if you tick “Remember this device”) — it never leaves your browser
+except as a request to `api.github.com`. Sign out to clear it.
+
+**Sample mode.** “Explore the panel with sample data” loads the current content without a
+token so you can click around; publishing is disabled there.
+
+> The admin page is `noindex, nofollow` and is not linked from the public site. Because
+> this is a static site, the protection is the GitHub token — anyone without a token can
+> open the page but cannot change anything.
 
 ---
 
 ## Files
 
 ```
-index.html               Home — hero, categories, featured products, process, FAQ
-products.html            Full catalogue with category filter, search & quick-view
-about.html               Company story, values, what we do
-contact.html             Contact details, WhatsApp enquiry form, map
-404.html                 Friendly "page not found" page
+index.html                 Home
+products.html              Catalogue — filter, search, quick view
+about.html                 Company story & values
+contact.html               Contact details, WhatsApp enquiry form, map
+404.html                   Not found
 
-assets/css/style.css     The whole design system (colours, type, layout, responsive)
-assets/js/site.js        ★ Site settings + categories + product catalogue
-assets/js/main.js        Behaviour: WhatsApp links, filters, search, modal, menu…
-assets/img/              Photos, logo and favicon
+admin/index.html           Admin panel (login + dashboard shell)
+data/content.json          ★ All website content (edited by the admin panel)
+assets/js/site.js          Loads content.json for the public site
+assets/js/main.js          Public site behaviour (order buttons, filters, modal…)
+assets/js/admin.js         Admin panel logic + GitHub publishing
+assets/css/style.css       Public design system
+assets/css/admin.css       Admin design system
+assets/img/                Photos, logo, favicon, uploads/
+.nojekyll                  Serve files as-is on GitHub Pages
 ```
 
-## Editing content
+### Content model (`data/content.json`)
 
-**Change a phone number / address / hours** → `assets/js/site.js` → `SITE` object.
-The HTML carries a readable fallback, but the JavaScript value wins on every page.
-
-**Add or edit a product** → `assets/js/site.js` → `PRODUCTS` array:
-
-```js
+```jsonc
 {
-  id: 'wire-rope-electric-hoist',      // unique, no spaces
-  name: 'Wire Rope Electric Hoist',
-  category: 'hoists',                  // one of the CATEGORIES slugs
-  image: 'assets/img/cat-electric-hoist.jpg',
-  badge: 'In stock',                   // optional yellow label, leave '' for none
-  featured: true,                      // show on the home page
-  blurb: 'One short sentence about the product.',
-  specs: ['Capacity 1–20 ton', 'Lift up to 30 m', '380–415 V / 3-phase']
+  "updated": "2026-12-08",
+  "settings": { "whatsapp": "8801…", "phoneDisplay": "+880 …", "email": "…",
+                "address": "…", "hours": "…", "facebook": "…", "mapQuery": "…",
+                "orderLabel": "Order Now", "priceNote": "Price on request",
+                "logo": "assets/img/logo-mark.png", "logoFull": "…", "favicon": "…" },
+  "hero":    { "badge": "…", "title": "…", "highlight": "…", "lead": "…",
+               "image": "…", "points": ["…"], "stats": [{ "value": "2009", "label": "…" }] },
+  "seo":     { "pages": { "home": { "title": "…", "description": "…" } }, "ogImage": "…" },
+  "categories": [{ "slug": "hoists", "name": "…", "image": "…" }],
+  "products":   [{ "id": "…", "name": "…", "category": "hoists", "image": "…",
+                   "badge": "In stock", "featured": true, "blurb": "…", "specs": ["…"] }]
 }
 ```
 
-**Add a category** → `CATEGORIES` array in the same file (`slug`, `name`, `short`,
-`desc`, `image`). The home grid, the product filter and the contact form dropdown
-all update automatically.
-
-**Replace a photo** → drop a new file into `assets/img/` using the same file name
-(or change the path in `site.js`). Recommended: 1200 × 900 px JPG, under 250 KB.
-
-**Colours / fonts** → the `:root` block at the top of `assets/css/style.css`.
+The admin panel writes this file for you — you rarely need to edit it by hand.
 
 ## WhatsApp behaviour
 
-Every element with `data-wa` becomes a `wa.me` link automatically. An optional
-`data-wa-msg="…"` sets the pre-filled message:
+Every element with `data-wa` becomes a `wa.me` link automatically; `data-wa-msg` sets the
+pre-filled message. Product buttons generate:
 
-```html
-<a class="btn btn--wa" href="#" data-wa
-   data-wa-msg="Assalamu alaikum, I need a 5 ton hoist.">Chat on WhatsApp</a>
-```
+> Assalamu alaikum MKM Trading Company,
+> I would like to order: **Wire Rope Electric Hoist**
+> Reference: wire-rope-electric-hoist
+> Please share the price, availability and delivery details.
 
-Product cards generate their own message, e.g.
-*“I am interested in: Wire Rope Electric Hoist. Please share the price, availability
-and delivery details.”*
-
-## Seo & sharing
-
-Each page has its own `<title>`, meta description and Open Graph tags. The home page
-also includes `LocalBusiness` structured data (JSON-LD) — update the phone/e-mail there
-as well when you change them in `site.js`.
-
-## Publish on GitHub Pages
-
-1. Push this branch / merge it into `main`.
-2. Repository **Settings → Pages**.
-3. *Build and deployment* → Source: **Deploy from a branch**.
-4. Branch: **main** (or this branch for a preview), folder: **/ (root)** → **Save**.
-5. The site appears at `https://<username>.github.io/<repo>/` within a minute or two.
-
-`.nojekyll` is included so files are served exactly as they are. A custom domain
-(e.g. `mkmtrading.com.bd`) can be added later under the same Pages settings.
+The **Order Now** label comes from `settings.orderLabel`, so you can change it to
+“অর্ডার করুন” or anything else from the panel.
 
 ## Local preview
 
 ```bash
 python3 -m http.server 8000
-# open http://localhost:8000
+# site:  http://localhost:8000
+# admin: http://localhost:8000/admin/
 ```
 
-No build step, no dependencies, no framework — open the files and they work.
+Use the local server (not double-clicking the file) — the site loads
+`data/content.json` with `fetch`, and the admin panel needs `sessionStorage`.
 
 ---
 
-© MKM Trading Company. All rights reserved. Photos are illustrative; replace them with
-your own product photography whenever it is available.
+© MKM Trading Company. All rights reserved. Photos are illustrative — replace them with
+your own product photography from the admin panel whenever it is available.
