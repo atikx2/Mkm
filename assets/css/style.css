@@ -1470,6 +1470,11 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   :root { --container: 1280px; }
 }
 
+/* ---------- 26b. Hero panel breakpoint ---------- */
+@media (max-width: 1160px) {
+  .hero__panel { display: none; }
+}
+
 /* ---------- 27. Tablet ---------- */
 @media (max-width: 1080px) {
   .cats { grid-template-columns: repeat(2, 1fr); }
@@ -1524,6 +1529,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   .nav__link::after { display: none; }
   .nav__link.is-active { background: var(--blue-soft); }
   .nav__cta { margin: 12px 0 0; height: 48px; }
+  body.is-nav-open { overflow: hidden; }
 
   .hero__inner { padding: 56px 0 118px; }
   .hero__panel { display: none; }
