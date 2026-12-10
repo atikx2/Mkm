@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Admin — MKM Trading Company</title>
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#071a2c">
@@ -27,6 +27,17 @@
 
     <h1>Welcome back</h1>
     <p class="login__lead">Sign in with a GitHub token to edit the live website — products, categories, logo, contact details, SEO and more.</p>
+
+    <ol class="login__steps">
+      <li><span>1</span><div><b>Create a token</b><small>github.com → Settings → Developer settings → Fine-grained tokens</small></div></li>
+      <li><span>2</span><div><b>Give it access</b><small>Only this repository · Permissions → Contents: Read and write</small></div></li>
+      <li><span>3</span><div><b>Paste &amp; connect</b><small>Publish to push your changes to the live site</small></div></li>
+    </ol>
+
+    <a class="login__token-link" href="https://github.com/settings/tokens?type=beta" target="_blank" rel="noopener">
+      Open GitHub token settings
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 10 14"/><path d="M18 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"/></svg>
+    </a>
 
     <form id="loginForm" class="login__form">
       <label class="field">

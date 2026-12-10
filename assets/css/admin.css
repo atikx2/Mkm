@@ -157,6 +157,53 @@ button { font-family: inherit; }
 
 .login h1 { font-size: clamp(1.8rem, 3vw, 2.4rem); margin-bottom: 10px; }
 .login__lead { color: var(--muted); max-width: 420px; margin-bottom: 30px; }
+.login__steps {
+  display: grid;
+  gap: 10px;
+  margin: 0 0 16px;
+}
+.login__steps li {
+  display: flex;
+  gap: 11px;
+  align-items: flex-start;
+  padding: 11px 13px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #fbfcfe;
+}
+.login__steps span {
+  display: grid;
+  place-items: center;
+  width: 24px; height: 24px;
+  flex: none;
+  border-radius: 7px;
+  background: var(--blue-soft);
+  color: var(--blue);
+  font-family: var(--font-display);
+  font-size: .74rem;
+  font-weight: 700;
+}
+.login__steps b {
+  display: block;
+  font-family: var(--font-display);
+  font-size: .86rem;
+  color: var(--ink-2);
+  line-height: 1.35;
+}
+.login__steps small { font-size: .76rem; color: var(--muted); line-height: 1.5; }
+.login__token-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 18px;
+  font-family: var(--font-display);
+  font-size: .84rem;
+  font-weight: 600;
+  color: var(--blue);
+}
+.login__token-link svg { width: 14px; height: 14px; }
+.login__token-link:hover { text-decoration: underline; }
+
 .login__form { display: grid; gap: 16px; }
 .login__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 .login__error {

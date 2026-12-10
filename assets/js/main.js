@@ -38,9 +38,20 @@
     return 'https://wa.me/' + waNumber() + '?text=' + encodeURIComponent(text);
   }
 
+  function productUrl(product) {
+    var path = 'products.html?product=' + encodeURIComponent(product.id);
+    try {
+      if (location.protocol === 'http:' || location.protocol === 'https:') {
+        return new URL(path, location.href).href;
+      }
+    } catch (e) { /* ignore */ }
+    return path;
+  }
+
   function productMessage(product) {
     return 'Assalamu alaikum ' + (S.name || 'MKM Trading Company') + ',\n\n' +
       'I would like to order: ' + product.name + '\n' +
+      'Product link: ' + productUrl(product) + '\n' +
       'Reference: ' + (product.id || '') + '\n\n' +
       'Please share the price, availability and delivery details.\n\nThank you.';
   }
@@ -210,6 +221,9 @@
 
     var page = (location.pathname.split('/').pop() || 'index.html').toLowerCase();
     $$('.nav__link', nav).forEach(function (link) {
+      if ((link.getAttribute('href') || '').toLowerCase() === page) link.classList.add('is-active');
+    });
+    $$('.mobile-nav__item').forEach(function (link) {
       if ((link.getAttribute('href') || '').toLowerCase() === page) link.classList.add('is-active');
     });
   }
@@ -410,6 +424,19 @@
     document.addEventListener('keydown', function (e) {
       if (e.key === 'Escape' && modal.classList.contains('is-open')) closeModal();
     });
+
+    /* shared links: products.html?product=<id> opens that product straight away */
+    window.MKM_OPEN_PRODUCT = openModal;
+  }
+
+  function initDeepLink() {
+    var id = new URLSearchParams(location.search).get('product');
+    if (!id) return;
+    var product = PRODUCTS.filter(function (p) { return p.id === id; })[0];
+    if (!product) return;
+    if (typeof window.MKM_OPEN_PRODUCT === 'function') {
+      setTimeout(function () { window.MKM_OPEN_PRODUCT(product); }, 350);
+    }
   }
 
   function initOrderTracking() {
@@ -500,6 +527,7 @@
     initFeatured();
     initCatalogue();
     initQuickView();
+    initDeepLink();
     initProductOptions();
     initEnquiryForm();
     initOrderTracking();

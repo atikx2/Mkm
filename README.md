@@ -128,8 +128,15 @@ pre-filled message. Product buttons generate:
 > Reference: wire-rope-electric-hoist
 > Please share the price, availability and delivery details.
 
+The message also carries a **link to the product** (`products.html?product=<id>`), and
+opening that link jumps straight to that product's quick-view card — handy when you send
+a product to a customer yourself.
+
 The **Order Now** label comes from `settings.orderLabel`, so you can change it to
 “অর্ডার করুন” or anything else from the panel.
+
+On phones the site shows a bottom icon menu (Home · Products · About · Contact) plus two
+floating icon buttons — WhatsApp and Call — above it.
 
 ## Local preview
 
