@@ -25,7 +25,7 @@
     "title": "Your trusted partner in",
     "highlight": "industrial lifting",
     "titleEnd": "solutions",
-    "lead": "MKM Trading Company supplies overhead cranes, hoists, lifting equipment, crane accessories, motors and genuine spare parts to industries across Bangladesh — with the technical support to keep them running.",
+    "lead": "MKM Trading Company supplies 380V and 220V hoists, chain hoists, hand winches, hoist and crane parts, busbar systems, motors, pole & pile machines, hydraulic pumps, air wrenches and fasteners to industries across Bangladesh — with the technical support to keep them running.",
     "image": "assets/img/hero-factory.jpg",
     "primaryLabel": "Explore products",
     "primaryLink": "products.html",
@@ -47,7 +47,7 @@
         "label": "Years of hands-on experience"
       },
       {
-        "value": "8",
+        "value": "12",
         "count": true,
         "label": "Product divisions under one roof"
       },
@@ -62,7 +62,7 @@
     "siteName": "MKM Trading Company",
     "titleTemplate": "{page} | MKM Trading Company",
     "ogImage": "assets/img/hero-factory.jpg",
-    "keywords": "crane supplier Bangladesh, EOT crane Dhaka, electric hoist, chain block, crane spare parts, hoist supplier Bangladesh",
+    "keywords": "380v hoist Bangladesh, 220v hoist Dhaka, chain hoist supplier, hand winch, hoist parts, busbar system, crane parts, crane duty motor, pole pile machine, hydraulic pump, air wrench, nuts bolts supplier Bangladesh",
     "analyticsId": "",
     "pages": {
       "home": {
@@ -85,436 +85,809 @@
   },
   "categories": [
     {
-      "slug": "overhead-cranes",
-      "name": "Overhead Cranes",
-      "short": "EOT & gantry cranes",
-      "desc": "Single girder, double girder, gantry and jib cranes built for continuous industrial duty.",
-      "image": "assets/img/cat-overhead-crane.jpg"
-    },
-    {
-      "slug": "hoists",
-      "name": "Electric & Manual Hoists",
-      "short": "Wire rope & chain",
-      "desc": "Wire rope hoists, chain hoists, chain blocks and lever hoists from 0.5 to 20 ton.",
+      "slug": "380v-hoist",
+      "name": "380V Hoist",
+      "short": "Three-phase electric",
+      "desc": "Industrial three-phase electric hoists for cranes, workshops and production lines — 380V/415V, 50 Hz.",
       "image": "assets/img/cat-electric-hoist.jpg"
     },
     {
-      "slug": "chain-blocks",
-      "name": "Chain Blocks & Lever Hoists",
-      "short": "Manual lifting",
-      "desc": "Heavy duty chain blocks and lever hoists for workshops, sites and maintenance teams.",
+      "slug": "220v-hoist",
+      "name": "220V Hoist",
+      "short": "Single-phase electric",
+      "desc": "Compact 220V single-phase hoists for workshops, warehouses and small lifting jobs.",
+      "image": "assets/img/cat-220v-hoist.jpg"
+    },
+    {
+      "slug": "chain-hoist",
+      "name": "Chain Hoist",
+      "short": "Chain block & lever",
+      "desc": "Manual chain blocks, lever hoists and trolley chain hoists from 0.5 ton to 20 ton.",
       "image": "assets/img/cat-chain-block.jpg"
     },
     {
-      "slug": "crane-parts",
-      "name": "Crane Spare Parts",
-      "short": "Genuine components",
-      "desc": "Hooks, hook blocks, wheels, brakes, buffers, drums and bearings for all crane makes.",
-      "image": "assets/img/cat-crane-parts.jpg"
+      "slug": "hand-winch",
+      "name": "Hand Winch Hoist",
+      "short": "Manual winch & puller",
+      "desc": "Hand winches, worm-gear winches and cable pullers for pulling, tensioning and lifting.",
+      "image": "assets/img/cat-hand-winch.jpg"
+    },
+    {
+      "slug": "hoist-parts",
+      "name": "Hoist Parts",
+      "short": "Brakes, hooks, ropes",
+      "desc": "Genuine hoist spares — wire ropes, brake assemblies, hooks, drums, pendant controls and limit switches.",
+      "image": "assets/img/cat-hoist-parts.jpg"
     },
     {
       "slug": "busbar",
-      "name": "Busbar & Electrification",
-      "short": "Power to the crane",
-      "desc": "Conductor busbar systems, current collectors and festoon cable trolley systems.",
+      "name": "Busbar & Parts",
+      "short": "Conductor & collectors",
+      "desc": "Crane conductor busbar systems, current collectors, festoon trolleys and cable accessories.",
       "image": "assets/img/cat-busbar.jpg"
     },
     {
-      "slug": "motors-gearboxes",
-      "name": "Motors & Gearboxes",
+      "slug": "crane-parts",
+      "name": "Crane Parts",
+      "short": "Wheels, buffers, drums",
+      "desc": "Crane wheels, hook blocks, buffers, couplings, drums and bearings for all crane makes.",
+      "image": "assets/img/cat-crane-parts.jpg"
+    },
+    {
+      "slug": "motors",
+      "name": "Motors",
       "short": "Crane duty drives",
-      "desc": "Crane duty motors, helical gear reducers and drive units for lifting and travel motion.",
+      "desc": "Crane duty motors, brake motors, geared motors and helical gear reducers.",
       "image": "assets/img/cat-motor-gearbox.jpg"
     },
     {
-      "slug": "controls-safety",
-      "name": "Controls & Safety",
-      "short": "Pendants & switches",
-      "desc": "Pendant stations, radio remote controls, limit switches and overload protection.",
-      "image": "assets/img/cat-controls.jpg"
+      "slug": "pole-pile-machine",
+      "name": "Pole & Pile Machine",
+      "short": "Piling & drilling rigs",
+      "desc": "Hydraulic pole driving machines, pile driving rigs, earth augers and vibratory hammers.",
+      "image": "assets/img/cat-pole-pile.jpg"
     },
     {
-      "slug": "lifting-gear",
-      "name": "Lifting & Rigging Gear",
-      "short": "Slings & shackles",
-      "desc": "Wire rope slings, web slings, shackles, swivel hooks and lifting accessories.",
-      "image": "assets/img/cat-lifting-gear.jpg"
+      "slug": "hydraulic-pumps",
+      "name": "Hydraulic Pumps",
+      "short": "Pumps, valves, cylinders",
+      "desc": "Hydraulic gear and piston pumps, control valves, cylinders and hose assemblies.",
+      "image": "assets/img/cat-hydraulic-pump.jpg"
+    },
+    {
+      "slug": "air-wrench",
+      "name": "Air Wrench & Parts",
+      "short": "Pneumatic tools",
+      "desc": "Pneumatic impact wrenches, air grinders and genuine spare parts for air tools.",
+      "image": "assets/img/cat-air-wrench.jpg"
+    },
+    {
+      "slug": "nuts-bolts",
+      "name": "Nuts & Bolts",
+      "short": "High tensile fasteners",
+      "desc": "High tensile bolts, nuts, washers, anchor bolts and crane rail fastening sets.",
+      "image": "assets/img/cat-nuts-bolts.jpg"
     }
   ],
   "products": [
     {
-      "id": "single-girder-eot-crane",
-      "name": "Single Girder EOT Crane",
-      "category": "overhead-cranes",
-      "image": "assets/img/cat-overhead-crane.jpg",
+      "id": "electric-wire-rope-hoist-380v",
+      "name": "3-Phase Electric Wire Rope Hoist",
+      "category": "380v-hoist",
+      "image": "assets/img/cat-electric-hoist.jpg",
       "badge": "Popular",
       "featured": true,
-      "blurb": "Compact electric overhead travelling crane for workshops, warehouses and light production lines.",
+      "blurb": "Workhorse 380V wire rope hoist for EOT cranes, gantries and heavy workshop lifting.",
       "specs": [
         "Capacity 1–20 ton",
-        "Span up to 25 m",
-        "Class M5 / M6 duty",
-        "Wire rope hoist"
+        "380–415 V / 50 Hz",
+        "Lift 6–30 m",
+        "Class M5 / M6 duty"
       ]
     },
     {
-      "id": "double-girder-eot-crane",
-      "name": "Double Girder EOT Crane",
-      "category": "overhead-cranes",
-      "image": "assets/img/cat-overhead-crane.jpg",
-      "badge": "Heavy duty",
-      "featured": false,
-      "blurb": "High capacity double girder crane for steel, cement and heavy fabrication bays.",
-      "specs": [
-        "Capacity 5–50 ton",
-        "Span up to 30 m",
-        "Class M6 / M7 duty",
-        "Cabin or pendant control"
-      ]
-    },
-    {
-      "id": "gantry-crane",
-      "name": "Gantry (Goliath) Crane",
-      "category": "overhead-cranes",
-      "image": "assets/img/cat-overhead-crane.jpg",
-      "badge": "",
-      "featured": false,
-      "blurb": "Free-standing gantry crane for yards and open storage areas where no runway exists.",
-      "specs": [
-        "Capacity 3–32 ton",
-        "Rail or tyre mounted",
-        "Outdoor rated",
-        "Custom span"
-      ]
-    },
-    {
-      "id": "jib-crane",
-      "name": "Pillar & Wall Jib Crane",
-      "category": "overhead-cranes",
-      "image": "assets/img/cat-overhead-crane.jpg",
-      "badge": "",
-      "featured": false,
-      "blurb": "Localised lifting at the workstation with 180°–360° slewing and smooth chain or rope hoist.",
-      "specs": [
-        "Capacity 0.5–5 ton",
-        "180° / 360° slew",
-        "Pillar or wall mounted",
-        "Indoor use"
-      ]
-    },
-    {
-      "id": "wire-rope-electric-hoist",
-      "name": "Wire Rope Electric Hoist",
-      "category": "hoists",
-      "image": "assets/img/cat-electric-hoist.jpg",
-      "badge": "In stock",
-      "featured": true,
-      "blurb": "Reliable electric wire rope hoist for crane trolleys, monorails and fixed lifting points.",
-      "specs": [
-        "Capacity 1–20 ton",
-        "Lift up to 30 m",
-        "380–415 V / 3-phase",
-        "IP55 protection"
-      ]
-    },
-    {
-      "id": "chain-electric-hoist",
-      "name": "Electric Chain Hoist",
-      "category": "hoists",
+      "id": "electric-chain-hoist-380v",
+      "name": "3-Phase Electric Chain Hoist",
+      "category": "380v-hoist",
       "image": "assets/img/cat-electric-hoist.jpg",
       "badge": "",
       "featured": false,
-      "blurb": "Lightweight electric chain hoist for fast, precise lifting in workshops and assembly lines.",
+      "blurb": "Compact three-phase chain hoist with hook suspension, trolley or double-rail mounting.",
       "specs": [
         "Capacity 0.5–5 ton",
-        "Single or dual speed",
-        "Hook or trolley mount",
-        "Low headroom option"
+        "380 V three phase",
+        "IP55 motor",
+        "Chain bag standard"
       ]
     },
     {
       "id": "low-headroom-hoist",
-      "name": "Low Headroom Hoist",
-      "category": "hoists",
+      "name": "Low Headroom Wire Rope Hoist",
+      "category": "380v-hoist",
       "image": "assets/img/cat-electric-hoist.jpg",
       "badge": "",
       "featured": false,
-      "blurb": "Maximum hook height where building clearance is limited — ideal for older factory sheds.",
+      "blurb": "Saves crane height where building clearance is tight — ideal for existing sheds.",
       "specs": [
         "Capacity 1–10 ton",
-        "Reduced headroom",
-        "Trolley mounted",
-        "Variable frequency option"
+        "Low headroom trolley",
+        "Dual speed option",
+        "FEM/ISO compliant"
       ]
     },
     {
-      "id": "chain-block",
-      "name": "Manual Chain Block",
-      "category": "chain-blocks",
-      "image": "assets/img/cat-chain-block.jpg",
+      "id": "dual-speed-hoist",
+      "name": "Dual Speed 380V Hoist",
+      "category": "380v-hoist",
+      "image": "assets/img/cat-electric-hoist.jpg",
       "badge": "In stock",
-      "featured": true,
-      "blurb": "Dependable manual chain block with forged hook and sealed bearings for daily site work.",
+      "featured": false,
+      "blurb": "Two-speed lifting for precise positioning of heavy and fragile loads.",
       "specs": [
-        "Capacity 1–20 ton",
+        "Capacity 1–10 ton",
+        "2-speed motor",
+        "Soft start available",
+        "Overload limiter"
+      ]
+    },
+    {
+      "id": "mini-electric-hoist-220v",
+      "name": "220V Mini Electric Hoist",
+      "category": "220v-hoist",
+      "image": "assets/img/cat-220v-hoist.jpg",
+      "badge": "Best seller",
+      "featured": true,
+      "blurb": "Single-phase mini hoist for workshops, garages and light material handling.",
+      "specs": [
+        "Capacity 200–1000 kg",
+        "220 V single phase",
+        "Lift 6–12 m",
+        "With remote control"
+      ]
+    },
+    {
+      "id": "electric-chain-hoist-220v",
+      "name": "220V Electric Chain Hoist",
+      "category": "220v-hoist",
+      "image": "assets/img/cat-220v-hoist.jpg",
+      "badge": "",
+      "featured": false,
+      "blurb": "Single-phase chain hoist that plugs into a normal 220V supply.",
+      "specs": [
+        "Capacity 0.5–2 ton",
+        "220 V single phase",
+        "Pendant control",
+        "Chain bag included"
+      ]
+    },
+    {
+      "id": "wire-rope-hoist-220v",
+      "name": "220V Wire Rope Hoist",
+      "category": "220v-hoist",
+      "image": "assets/img/cat-220v-hoist.jpg",
+      "badge": "",
+      "featured": false,
+      "blurb": "Wire rope hoist for smooth, low-noise lifting on single-phase power.",
+      "specs": [
+        "Capacity 500 kg–2 ton",
+        "220 V single phase",
+        "Grooved drum",
+        "Limit switches"
+      ]
+    },
+    {
+      "id": "portable-hoist-trolley",
+      "name": "Portable 220V Hoist with Trolley",
+      "category": "220v-hoist",
+      "image": "assets/img/cat-220v-hoist.jpg",
+      "badge": "",
+      "featured": false,
+      "blurb": "Hoist and I-beam trolley combination you can move between bays.",
+      "specs": [
+        "Capacity 250–500 kg",
+        "Fits 50–100 mm beam",
+        "Push travel trolley",
+        "Quick clamp mount"
+      ]
+    },
+    {
+      "id": "manual-chain-block",
+      "name": "Manual Chain Block",
+      "category": "chain-hoist",
+      "image": "assets/img/cat-chain-block.jpg",
+      "badge": "Popular",
+      "featured": true,
+      "blurb": "Heavy duty chain block for workshops, sites and maintenance teams.",
+      "specs": [
+        "Capacity 0.5–20 ton",
         "Lift 3–12 m",
-        "Grade 80 chain",
-        "Overload protection"
+        "Grade 80 load chain",
+        "Double pawl brake"
+      ]
+    },
+    {
+      "id": "chain-block-10-ton",
+      "name": "Heavy Duty Chain Block 10 Ton",
+      "category": "chain-hoist",
+      "image": "assets/img/cat-chain-block.jpg",
+      "badge": "",
+      "featured": false,
+      "blurb": "Extra-robust 10 ton block with forged hooks and sealed gear case.",
+      "specs": [
+        "Capacity 10 ton",
+        "Lift 6 m",
+        "Forged hooks",
+        "Sealed gearbox"
       ]
     },
     {
       "id": "lever-hoist",
-      "name": "Lever Hoist / Puller",
-      "category": "chain-blocks",
+      "name": "Lever Hoist (Ratchet)",
+      "category": "chain-hoist",
       "image": "assets/img/cat-chain-block.jpg",
       "badge": "",
       "featured": false,
-      "blurb": "Portable lever hoist for pulling, tensioning and lifting in maintenance and rigging jobs.",
+      "blurb": "Ratchet lever hoist for pulling, tensioning and lifting in tight spaces.",
       "specs": [
         "Capacity 0.75–9 ton",
-        "Short handle effort",
+        "Lift 1.5–3 m",
         "Free-chain mode",
         "Compact body"
       ]
     },
     {
-      "id": "crane-hook-block",
-      "name": "Forged Crane Hook & Hook Block",
-      "category": "crane-parts",
-      "image": "assets/img/cat-crane-parts.jpg",
-      "badge": "Genuine",
-      "featured": true,
-      "blurb": "Forged single and double hook blocks with safety latch, sheaves and thrust bearings.",
+      "id": "geared-trolley-chain-hoist",
+      "name": "Chain Hoist with Geared Trolley",
+      "category": "chain-hoist",
+      "image": "assets/img/cat-chain-block.jpg",
+      "badge": "",
+      "featured": false,
+      "blurb": "Chain block on a geared trolley for easy positioning along the beam.",
       "specs": [
-        "Capacity 1–50 ton",
-        "Forged steel",
-        "Safety latch included",
+        "Capacity 1–10 ton",
+        "Geared travel",
+        "Adjustable flange",
+        "Anti-drop plates"
+      ]
+    },
+    {
+      "id": "manual-hand-winch",
+      "name": "Manual Hand Winch",
+      "category": "hand-winch",
+      "image": "assets/img/cat-hand-winch.jpg",
+      "badge": "",
+      "featured": false,
+      "blurb": "Worm-gear hand winch with self-locking drum for pulling and lifting.",
+      "specs": [
+        "Capacity 500–3000 kg",
+        "Worm gear self-lock",
+        "Steel drum",
+        "Powder coated frame"
+      ]
+    },
+    {
+      "id": "wire-rope-hand-winch",
+      "name": "Wire Rope Hand Winch",
+      "category": "hand-winch",
+      "image": "assets/img/cat-hand-winch.jpg",
+      "badge": "",
+      "featured": false,
+      "blurb": "Hand winch supplied with wire rope and hook, ready to mount.",
+      "specs": [
+        "Capacity 1000 kg",
+        "20 m wire rope",
+        "Hook included",
+        "Bolt-on base"
+      ]
+    },
+    {
+      "id": "brake-hand-winch",
+      "name": "Hand Winch with Auto Brake",
+      "category": "hand-winch",
+      "image": "assets/img/cat-hand-winch.jpg",
+      "badge": "New",
+      "featured": false,
+      "blurb": "Automatic brake holds the load the moment you release the handle.",
+      "specs": [
+        "Capacity 800–2000 kg",
+        "Automatic brake",
+        "Marine grade option",
+        "Compact design"
+      ]
+    },
+    {
+      "id": "chain-lever-puller",
+      "name": "Chain Lever Puller",
+      "category": "hand-winch",
+      "image": "assets/img/cat-hand-winch.jpg",
+      "badge": "",
+      "featured": false,
+      "blurb": "Portable lever puller for cable pulling, alignment and tensioning work.",
+      "specs": [
+        "Capacity 1.5–6 ton",
+        "Lift 1.5 m",
+        "Aluminium body option",
+        "Carry case"
+      ]
+    },
+    {
+      "id": "hoist-wire-rope",
+      "name": "Hoist Wire Rope",
+      "category": "hoist-parts",
+      "image": "assets/img/cat-hoist-parts.jpg",
+      "badge": "In stock",
+      "featured": false,
+      "blurb": "Galvanised and bright wire rope cut to length with pressed thimbles.",
+      "specs": [
+        "6×36 IWRC",
+        "Diameter 8–20 mm",
+        "Galvanised / bright",
+        "Cut to length"
+      ]
+    },
+    {
+      "id": "hoist-brake-assembly",
+      "name": "Hoist Brake Assembly",
+      "category": "hoist-parts",
+      "image": "assets/img/cat-hoist-parts.jpg",
+      "badge": "",
+      "featured": false,
+      "blurb": "Conical and magnetic brake parts to restore safe holding of the load.",
+      "specs": [
+        "Conical & magnetic",
+        "For 0.5–10 ton hoists",
+        "Complete or parts",
+        "Tested before dispatch"
+      ]
+    },
+    {
+      "id": "forged-lifting-hook",
+      "name": "Forged Lifting Hook with Latch",
+      "category": "hoist-parts",
+      "image": "assets/img/cat-hoist-parts.jpg",
+      "badge": "",
+      "featured": false,
+      "blurb": "Drop-forged hooks with safety latch, tested and stamped.",
+      "specs": [
+        "Capacity 1–20 ton",
+        "Safety latch",
+        "Forged carbon steel",
         "Load tested"
       ]
     },
     {
-      "id": "crane-wheel",
-      "name": "Crane Wheel & Bearing Assembly",
-      "category": "crane-parts",
-      "image": "assets/img/cat-crane-parts.jpg",
+      "id": "hoist-pendant-control",
+      "name": "Hoist Pendant Control Station",
+      "category": "hoist-parts",
+      "image": "assets/img/cat-hoist-parts.jpg",
       "badge": "",
       "featured": false,
-      "blurb": "Replacement crane wheels, shafts and bearing housings to keep long-travel motion smooth.",
+      "blurb": "Replacement pendant stations with cable and strain relief.",
       "specs": [
-        "Diameter on request",
-        "Forged / cast steel",
-        "Matching bearings",
-        "OEM dimensions"
+        "2 / 4 / 6 button",
+        "250 V rated",
+        "IP65 enclosure",
+        "Cable length to order"
       ]
     },
     {
-      "id": "crane-brake",
-      "name": "Electro-Hydraulic Brake",
-      "category": "crane-parts",
-      "image": "assets/img/cat-crane-parts.jpg",
-      "badge": "",
-      "featured": false,
-      "blurb": "Thruster and electro-hydraulic brakes for hoisting and travel drives with fast response.",
-      "specs": [
-        "Drum or disc type",
-        "Adjustable torque",
-        "IP54 enclosure",
-        "Spare linings available"
-      ]
-    },
-    {
-      "id": "crane-buffer",
-      "name": "Crane Buffer & End Stop",
-      "category": "crane-parts",
-      "image": "assets/img/cat-crane-parts.jpg",
-      "badge": "",
-      "featured": false,
-      "blurb": "Energy absorbing buffers and rail end stops that protect the crane structure and runway.",
-      "specs": [
-        "Polyurethane / spring",
-        "Rail mounted",
-        "Impact rated",
-        "Pair sets"
-      ]
-    },
-    {
-      "id": "rail-clamp-festoon",
-      "name": "Rail Clamp & Festoon System",
-      "category": "crane-parts",
-      "image": "assets/img/cat-crane-parts.jpg",
-      "badge": "",
-      "featured": false,
-      "blurb": "Rail clamps, cable trolleys and festoon wire rope systems for clean cable management.",
-      "specs": [
-        "Heavy duty clips",
-        "Galvanised rope",
-        "Trolley sets",
-        "Corrosion resistant"
-      ]
-    },
-    {
-      "id": "busbar-system",
-      "name": "Crane Busbar Conductor System",
+      "id": "conductor-busbar-system",
+      "name": "Conductor Busbar System",
       "category": "busbar",
       "image": "assets/img/cat-busbar.jpg",
-      "badge": "",
-      "featured": true,
-      "blurb": "Insulated copper busbar system delivering stable power to cranes along the runway.",
+      "badge": "Popular",
+      "featured": false,
+      "blurb": "Crane electrification with copper conductor rails and insulated housings.",
       "specs": [
-        "63 A – 400 A",
+        "4 or 6 conductor",
+        "50–200 A",
         "Copper / aluminium",
-        "IP23 insulated cover",
-        "Complete with joins"
+        "Galvanised housing"
       ]
     },
     {
       "id": "current-collector",
-      "name": "Current Collector (Busbar Collector)",
+      "name": "Current Collector / Sliding Shoe",
       "category": "busbar",
       "image": "assets/img/cat-busbar.jpg",
       "badge": "",
       "featured": false,
-      "blurb": "Spring-loaded current collectors with carbon or copper graphite shoes for low wear.",
+      "blurb": "Replacement collectors that keep the crane powered along the runway.",
       "specs": [
-        "Compatible with busbar",
-        "Carbon graphite shoe",
-        "Spring loaded arm",
-        "Easy replacement"
+        "For 4/6 conductor",
+        "Spring loaded",
+        "Carbon or copper shoe",
+        "Quick fit"
       ]
     },
     {
-      "id": "festoon-trolley",
+      "id": "festoon-cable-trolley",
       "name": "Festoon Cable Trolley System",
       "category": "busbar",
       "image": "assets/img/cat-busbar.jpg",
       "badge": "",
       "featured": false,
-      "blurb": "Cable festooning for hoists and cranes, supplied complete with wire rope and brackets.",
+      "blurb": "C-track festoon system with flat cable, trolleys and end clamps.",
       "specs": [
-        "Trolley + rope",
-        "UV stabilised wheels",
-        "Loose or fixed ends",
-        "Custom lengths"
+        "C-track 30–63 mm",
+        "Flat cable included",
+        "Galvanised steel",
+        "Trolley spacing to suit"
+      ]
+    },
+    {
+      "id": "busbar-accessories",
+      "name": "Busbar Hangers & Joints",
+      "category": "busbar",
+      "image": "assets/img/cat-busbar.jpg",
+      "badge": "",
+      "featured": false,
+      "blurb": "Hangers, expansion joints, end caps and feed terminals for busbar runs.",
+      "specs": [
+        "Hangers & brackets",
+        "Expansion joints",
+        "End caps",
+        "Feed terminals"
+      ]
+    },
+    {
+      "id": "crane-wheel-block",
+      "name": "Crane Wheel Block",
+      "category": "crane-parts",
+      "image": "assets/img/cat-crane-parts.jpg",
+      "badge": "",
+      "featured": false,
+      "blurb": "Forged and cast crane wheels with bearing housings, machined to your size.",
+      "specs": [
+        "Ø250–800 mm",
+        "Forged / cast",
+        "Bearing housing",
+        "Single & double flange"
+      ]
+    },
+    {
+      "id": "crane-buffer",
+      "name": "Crane Buffer (Rubber / Spring)",
+      "category": "crane-parts",
+      "image": "assets/img/cat-crane-parts.jpg",
+      "badge": "",
+      "featured": false,
+      "blurb": "End buffers that absorb impact and protect the runway structure.",
+      "specs": [
+        "Ø100–400 mm",
+        "Rubber or spring",
+        "Bolt-on flange",
+        "Pair supply"
+      ]
+    },
+    {
+      "id": "crane-hook-block",
+      "name": "Crane Hook Block",
+      "category": "crane-parts",
+      "image": "assets/img/cat-crane-parts.jpg",
+      "badge": "Best seller",
+      "featured": true,
+      "blurb": "Multi-sheave hook blocks with thrust bearings and safety latches.",
+      "specs": [
+        "1–50 ton",
+        "1–4 sheaves",
+        "Forged hook",
+        "Safety latch"
+      ]
+    },
+    {
+      "id": "rope-drum-coupling",
+      "name": "Rope Drum & Gear Coupling",
+      "category": "crane-parts",
+      "image": "assets/img/cat-crane-parts.jpg",
+      "badge": "",
+      "featured": false,
+      "blurb": "Machined rope drums and gear couplings for hoisting and travel drives.",
+      "specs": [
+        "Grooved drum",
+        "Gear coupling",
+        "Shaft sizes to order",
+        "Balanced finish"
       ]
     },
     {
       "id": "crane-duty-motor",
-      "name": "Crane Duty Electric Motor",
-      "category": "motors-gearboxes",
+      "name": "Crane Duty Motor",
+      "category": "motors",
       "image": "assets/img/cat-motor-gearbox.jpg",
-      "badge": "",
+      "badge": "Popular",
       "featured": true,
       "blurb": "Crane duty motors built for frequent starting, reversing and high ambient temperatures.",
       "specs": [
         "0.4–30 kW",
         "380–415 V / 50 Hz",
         "Insulation class F",
-        "Squirrel cage"
+        "S3 / S4 duty"
       ]
     },
     {
       "id": "helical-gear-reducer",
       "name": "Helical Gear Reducer",
-      "category": "motors-gearboxes",
+      "category": "motors",
       "image": "assets/img/cat-motor-gearbox.jpg",
       "badge": "",
       "featured": false,
-      "blurb": "Hardened helical gearboxes for hoisting and long-travel drives with quiet operation.",
+      "blurb": "Hardened helical reducers for hoisting and long travel drives.",
       "specs": [
-        "Ratios to order",
+        "Ratio 10–200",
+        "Foot / flange mount",
         "Hardened gears",
-        "Oil lubricated",
-        "Foot / flange mount"
+        "Oil lubricated"
       ]
     },
     {
-      "id": "pendant-station",
-      "name": "Pendant Control Station",
-      "category": "controls-safety",
-      "image": "assets/img/cat-controls.jpg",
+      "id": "brake-motor",
+      "name": "Brake Motor",
+      "category": "motors",
+      "image": "assets/img/cat-motor-gearbox.jpg",
       "badge": "",
       "featured": false,
-      "blurb": "Ergonomic push-button pendant stations with emergency stop and weatherproof housing.",
+      "blurb": "Motor with integrated DC brake for travel motions that must stop precisely.",
       "specs": [
-        "2–12 buttons",
-        "IP65 housing",
-        "Emergency stop",
-        "Coiled cable set"
+        "0.2–7.5 kW",
+        "DC brake",
+        "IP55",
+        "Manual release lever"
       ]
     },
     {
-      "id": "radio-remote",
-      "name": "Radio Remote Control",
-      "category": "controls-safety",
-      "image": "assets/img/cat-controls.jpg",
-      "badge": "",
-      "featured": true,
-      "blurb": "Wireless crane control so operators can work from a safe position on the floor.",
-      "specs": [
-        "Up to 100 m range",
-        "Rechargeable battery",
-        "Multi-speed",
-        "Crane + hoist control"
-      ]
-    },
-    {
-      "id": "limit-switch",
-      "name": "Limit Switch & Overload Protector",
-      "category": "controls-safety",
-      "image": "assets/img/cat-controls.jpg",
+      "id": "slip-ring-motor",
+      "name": "Slip Ring Motor",
+      "category": "motors",
+      "image": "assets/img/cat-motor-gearbox.jpg",
       "badge": "",
       "featured": false,
-      "blurb": "Hoist limit switches and electronic overload protection to safeguard people and loads.",
+      "blurb": "High starting torque slip ring motors for heavy hoisting duty.",
       "specs": [
-        "Lever / gravity type",
-        "IP65 rated",
-        "Overload cut-off",
-        "Easy retrofit"
+        "5–45 kW",
+        "Slip ring rotor",
+        "Heavy duty bearings",
+        "Class F insulation"
       ]
     },
     {
-      "id": "wire-rope-sling",
-      "name": "Wire Rope Sling Set",
-      "category": "lifting-gear",
-      "image": "assets/img/cat-lifting-gear.jpg",
+      "id": "hydraulic-pole-driver",
+      "name": "Hydraulic Pole Driving Machine",
+      "category": "pole-pile-machine",
+      "image": "assets/img/cat-pole-pile.jpg",
+      "badge": "New",
+      "featured": false,
+      "blurb": "Drives electric and concrete poles quickly with hydraulic clamping.",
+      "specs": [
+        "Pole 8–20 m",
+        "Hydraulic clamp",
+        "Crawler or tractor base",
+        "Diesel / electric"
+      ]
+    },
+    {
+      "id": "pile-driving-rig",
+      "name": "Pile Driving Rig",
+      "category": "pole-pile-machine",
+      "image": "assets/img/cat-pole-pile.jpg",
+      "badge": "",
+      "featured": false,
+      "blurb": "Rig for 300–500 mm piles with adjustable mast and winch.",
+      "specs": [
+        "Pile 300–500 mm",
+        "Mast height to order",
+        "Twin winch",
+        "Safety interlocks"
+      ]
+    },
+    {
+      "id": "earth-auger",
+      "name": "Earth Auger / Post Hole Digger",
+      "category": "pole-pile-machine",
+      "image": "assets/img/cat-pole-pile.jpg",
+      "badge": "",
+      "featured": false,
+      "blurb": "Auger attachment for fast, clean holes in soil and soft rock.",
+      "specs": [
+        "Ø100–600 mm",
+        "Depth to 3 m",
+        "Tractor PTO option",
+        "Replaceable teeth"
+      ]
+    },
+    {
+      "id": "vibratory-hammer",
+      "name": "Hydraulic Vibratory Hammer",
+      "category": "pole-pile-machine",
+      "image": "assets/img/cat-pole-pile.jpg",
+      "badge": "",
+      "featured": false,
+      "blurb": "Vibratory hammer for sheet piles and casing with low noise.",
+      "specs": [
+        "5–15 ton pull",
+        "Hydraulic power pack",
+        "Low noise",
+        "Quick coupler"
+      ]
+    },
+    {
+      "id": "hydraulic-gear-pump",
+      "name": "Hydraulic Gear Pump",
+      "category": "hydraulic-pumps",
+      "image": "assets/img/cat-hydraulic-pump.jpg",
       "badge": "In stock",
+      "featured": false,
+      "blurb": "Cast iron gear pumps for machine tools, presses and hydraulic power packs.",
+      "specs": [
+        "5–40 cc/rev",
+        "Up to 200 bar",
+        "Cast iron body",
+        "Clockwise / anti-clockwise"
+      ]
+    },
+    {
+      "id": "hydraulic-piston-pump",
+      "name": "Hydraulic Piston Pump",
+      "category": "hydraulic-pumps",
+      "image": "assets/img/cat-hydraulic-pump.jpg",
+      "badge": "",
+      "featured": false,
+      "blurb": "Variable displacement piston pumps for high pressure systems.",
+      "specs": [
+        "10–100 cc/rev",
+        "Up to 350 bar",
+        "Variable displacement",
+        "Pressure compensator"
+      ]
+    },
+    {
+      "id": "hydraulic-valve",
+      "name": "Hydraulic Directional Valve",
+      "category": "hydraulic-pumps",
+      "image": "assets/img/cat-hydraulic-pump.jpg",
+      "badge": "",
+      "featured": false,
+      "blurb": "Monoblock and sectional valves to control flow to each cylinder.",
+      "specs": [
+        "30–80 L/min",
+        "1–8 sections",
+        "Manual / solenoid",
+        "Relief valve built in"
+      ]
+    },
+    {
+      "id": "hydraulic-cylinder",
+      "name": "Hydraulic Cylinder",
+      "category": "hydraulic-pumps",
+      "image": "assets/img/cat-hydraulic-pump.jpg",
+      "badge": "",
+      "featured": false,
+      "blurb": "Welded and tie-rod cylinders with chrome plated rods.",
+      "specs": [
+        "Bore 30–150 mm",
+        "Stroke to order",
+        "210 bar rated",
+        "Chrome plated rod"
+      ]
+    },
+    {
+      "id": "air-impact-wrench-1-inch",
+      "name": "1\" Pneumatic Impact Wrench",
+      "category": "air-wrench",
+      "image": "assets/img/cat-air-wrench.jpg",
+      "badge": "Best seller",
       "featured": true,
-      "blurb": "Machine-pressed wire rope slings with thimbles, made to the length your lifting plan needs.",
+      "blurb": "Heavy duty 1 inch air wrench for truck, crane and structural bolting.",
       "specs": [
-        "6–40 mm rope",
-        "Ferrule pressed",
-        "Custom length",
-        "Test certificate on request"
+        "1600 Nm torque",
+        "1\" square drive",
+        "Air 6.3 bar",
+        "Twin hammer"
       ]
     },
     {
-      "id": "shackles-hooks",
-      "name": "Bow Shackle & Swivel Hook",
-      "category": "lifting-gear",
-      "image": "assets/img/cat-lifting-gear.jpg",
+      "id": "air-impact-wrench-3-4",
+      "name": "3/4\" Air Impact Wrench",
+      "category": "air-wrench",
+      "image": "assets/img/cat-air-wrench.jpg",
       "badge": "",
       "featured": false,
-      "blurb": "Forged bow shackles, swivel hooks and eye bolts with clear safe working load marking.",
+      "blurb": "Compact air wrench for maintenance bays and workshop assembly.",
       "specs": [
-        "SWL 0.5–25 ton",
-        "Forged & galvanised",
-        "Screw pin / safety pin",
-        "Marked SWL"
+        "1000 Nm torque",
+        "3/4\" drive",
+        "Light body",
+        "Rear exhaust"
       ]
     },
     {
-      "id": "web-sling",
-      "name": "Web Sling & Lifting Belt",
-      "category": "lifting-gear",
-      "image": "assets/img/cat-lifting-gear.jpg",
+      "id": "air-die-grinder",
+      "name": "Air Die Grinder & Angle Grinder",
+      "category": "air-wrench",
+      "image": "assets/img/cat-air-wrench.jpg",
       "badge": "",
       "featured": false,
-      "blurb": "Soft polyester web slings for finished goods, machinery and delicate surfaces.",
+      "blurb": "Pneumatic grinders for deburring, cleaning and weld preparation.",
       "specs": [
-        "1–20 ton",
-        "Polyester webbing",
-        "Reinforced eyes",
-        "Colour coded by capacity"
+        "20,000 rpm",
+        "6 mm collet",
+        "Low vibration",
+        "Safety guard"
+      ]
+    },
+    {
+      "id": "air-wrench-parts",
+      "name": "Air Wrench Spare Parts",
+      "category": "air-wrench",
+      "image": "assets/img/cat-air-wrench.jpg",
+      "badge": "",
+      "featured": false,
+      "blurb": "Genuine spares: anvils, rotor vanes, triggers and repair kits.",
+      "specs": [
+        "Anvil & hammer",
+        "Rotor vanes",
+        "Trigger & valve",
+        "Repair kits"
+      ]
+    },
+    {
+      "id": "high-tensile-bolt",
+      "name": "High Tensile Hex Bolt (8.8 / 10.9)",
+      "category": "nuts-bolts",
+      "image": "assets/img/cat-nuts-bolts.jpg",
+      "badge": "In stock",
+      "featured": false,
+      "blurb": "Zinc plated and black oxide hex bolts for structural and machinery use.",
+      "specs": [
+        "M8–M36",
+        "Grade 8.8 / 10.9",
+        "Zinc / black oxide",
+        "Full & half thread"
+      ]
+    },
+    {
+      "id": "nut-washer-set",
+      "name": "Hex Nut & Washer Set",
+      "category": "nuts-bolts",
+      "image": "assets/img/cat-nuts-bolts.jpg",
+      "badge": "",
+      "featured": false,
+      "blurb": "Matched nuts and washers to the same grade as your bolts.",
+      "specs": [
+        "M8–M36",
+        "ISO 4032 / 7089",
+        "HDG available",
+        "Bulk or boxed"
+      ]
+    },
+    {
+      "id": "anchor-bolt",
+      "name": "Anchor / Foundation Bolt",
+      "category": "nuts-bolts",
+      "image": "assets/img/cat-nuts-bolts.jpg",
+      "badge": "",
+      "featured": false,
+      "blurb": "Anchor bolts with templates and nuts for crane columns and machines.",
+      "specs": [
+        "M16–M42",
+        "Length to order",
+        "J / L bend",
+        "Template supplied"
+      ]
+    },
+    {
+      "id": "rail-fish-bolt",
+      "name": "Crane Rail Fish Bolt & Clip",
+      "category": "nuts-bolts",
+      "image": "assets/img/cat-nuts-bolts.jpg",
+      "badge": "",
+      "featured": false,
+      "blurb": "Rail fastening sets that hold crane rails to the runway girder.",
+      "specs": [
+        "Rail 24–43 kg",
+        "Fish bolts & nuts",
+        "Rail clips",
+        "Spring washers"
       ]
     }
   ]

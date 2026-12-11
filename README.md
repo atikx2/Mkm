@@ -110,11 +110,19 @@ assets/img/                Photos, logo, favicon, uploads/
   "hero":    { "badge": "…", "title": "…", "highlight": "…", "lead": "…",
                "image": "…", "points": ["…"], "stats": [{ "value": "2009", "label": "…" }] },
   "seo":     { "pages": { "home": { "title": "…", "description": "…" } }, "ogImage": "…" },
-  "categories": [{ "slug": "hoists", "name": "…", "image": "…" }],
-  "products":   [{ "id": "…", "name": "…", "category": "hoists", "image": "…",
+  "categories": [{ "slug": "380v-hoist", "name": "380V Hoist", "short": "Three-phase electric",
+                   "desc": "…", "image": "assets/img/cat-electric-hoist.jpg" }],
+  "products":   [{ "id": "…", "name": "…", "category": "380v-hoist", "image": "…",
                    "badge": "In stock", "featured": true, "blurb": "…", "specs": ["…"] }]
 }
 ```
+
+The catalogue currently ships with **12 categories** (380V Hoist, 220V Hoist, Chain Hoist,
+Hand Winch Hoist, Hoist Parts, Busbar & Parts, Crane Parts, Motors, Pole & Pile Machine,
+Hydraulic Pumps, Air Wrench & Parts, Nuts & Bolts) and **48 products** (4 per category,
+6 featured). The header **Categories** menu builds itself from this list — add a category in
+the admin panel and it appears in the mega menu, the home page grid, the catalogue filters
+and the contact form dropdown automatically.
 
 The admin panel writes this file for you — you rarely need to edit it by hand.
 

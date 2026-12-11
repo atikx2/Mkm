@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css?v=4">
+<link rel="stylesheet" href="assets/css/style.css?v=5">
 </head>
 <body data-page="about">
 <a class="skip-link" href="#main">Skip to content</a>
@@ -65,6 +65,19 @@
     <nav class="nav" id="nav" aria-label="Main navigation">
       <a class="nav__link" href="index.html">Home</a>
       <a class="nav__link" href="products.html">Products</a>
+      <div class="nav__group" id="catMenu">
+        <button class="nav__link nav__toggle" type="button" id="catToggle" aria-expanded="false" aria-controls="megaPanel">
+          Categories
+          <svg class="nav__caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <div class="mega" id="megaPanel">
+          <div class="mega__head">
+            <span class="mega__eyebrow">Product categories</span>
+            <a class="mega__all" href="products.html">View all products<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+          <div class="mega__grid" id="megaGrid"></div>
+        </div>
+      </div>
       <a class="nav__link" href="about.html">About Us</a>
       <a class="nav__link" href="contact.html">Contact</a>
       <a class="btn btn--wa nav__cta" href="#" data-wa data-wa-msg="Assalamu alaikum MKM Trading Company, I would like to enquire about a product.">
@@ -229,7 +242,7 @@
           <span class="stat__label">Year established in Dhaka</span>
         </div>
         <div class="stat">
-          <span class="stat__num"><span data-count="8">8</span></span>
+          <span class="stat__num"><span data-count="12">12</span></span>
           <span class="stat__label">Product divisions supplied</span>
         </div>
         <div class="stat">
@@ -359,6 +372,6 @@
 
 
 <script src="assets/js/site.js"></script>
-<script src="assets/js/main.js"></script>
+<script src="assets/js/main.js?v=5"></script>
 </body>
 </html>
