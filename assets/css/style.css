@@ -1799,16 +1799,19 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .mega__item:hover { background: var(--blue-soft); color: var(--blue); }
 .mega__item:hover strong { color: var(--blue); }
 
+/* Drawer on phones/tablets = the 12 categories + All Products button.
+   Home / Products / About / Contact already live in the sticky bottom bar. */
+.nav__all { display: none; }
+
 @media (max-width: 1050px) {
-  .nav__group { position: static; }
-  .nav__toggle { width: 100%; justify-content: space-between; padding: 14px 12px; font-size: 1rem; }
-  .nav__toggle::after { display: none; }
-  .nav__toggle.is-active,
-  .nav__group.is-open > .nav__toggle { background: var(--blue-soft); }
+  .nav > .nav__link:not(.nav__toggle), .nav__cta { display: none; }
+  .nav__group { position: static; display: block; }
+  .nav__toggle { display: none; }
+
   .mega {
     position: static;
     width: auto;
-    padding: 4px 2px 8px;
+    padding: 0;
     border: 0;
     border-radius: 0;
     box-shadow: none;
@@ -1817,30 +1820,87 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
     visibility: visible;
     pointer-events: auto;
     transform: none;
-    display: none;
+    display: block;
     transition: none;
   }
   .mega::before { display: none; }
-  .nav__group.is-open > .mega { display: block; transform: none; }
-  .mega__head { display: none; }
-  .mega__grid { grid-template-columns: 1fr 1fr; gap: 8px; }
-  .mega__item {
-    padding: 9px;
-    background: #f7f9fc;
-    border: 1px solid var(--line);
-    gap: 8px;
+  .mega__head {
+    display: flex;
+    justify-content: flex-start;
+    padding: 2px 12px 8px;
+    margin: 0;
+    border-bottom: 0;
   }
-  .mega__item img { width: 34px; height: 34px; border-radius: 9px; }
-  .mega__item strong { font-size: .82rem; }
-  .mega__item span { display: none; }
+  .mega__all { display: none; }
+  .mega__grid { grid-template-columns: 1fr; gap: 2px; }
+  .mega__item { padding: 10px 12px; gap: 12px; border-radius: 12px; }
+  .mega__item img { width: 42px; height: 42px; border-radius: 11px; }
+  .mega__item strong { font-size: .96rem; }
+  .mega__item span { display: block; font-size: .74rem; margin-top: 3px; }
+  .mega__item:active { background: var(--blue-soft); }
+
+  .nav__all {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    margin-top: 12px;
+    height: 52px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #0b53ae, var(--blue-bright));
+    color: #fff;
+    font-family: var(--font-display);
+    font-size: .96rem;
+    font-weight: 700;
+    letter-spacing: -.005em;
+    box-shadow: 0 16px 30px -18px rgba(13, 91, 189, .95);
+  }
+  .nav__all:hover, .nav__all:focus-visible { color: #fff; }
+  .nav__all svg { width: 18px; height: 18px; }
 }
 
+/* Pager on the catalogue */
+.pager {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin: 36px 0 0;
+}
+.pager__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-width: 46px;
+  height: 46px;
+  padding: 0 14px;
+  border: 1px solid var(--line-strong);
+  border-radius: 12px;
+  background: #fff;
+  color: var(--ink-2);
+  font-family: var(--font-display);
+  font-size: .9rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background .2s var(--ease), border-color .2s var(--ease), color .2s var(--ease), transform .2s var(--ease);
+}
+.pager__btn svg { width: 16px; height: 16px; }
+.pager__btn:hover:not(:disabled) { border-color: var(--blue); color: var(--blue); transform: translateY(-1px); }
+.pager__btn.is-active { background: var(--navy); border-color: var(--navy); color: #fff; }
+.pager__btn:disabled { opacity: .4; cursor: not-allowed; }
+.pager__dots { padding: 0 4px; color: var(--muted); font-weight: 700; }
+
 @media (max-width: 640px) {
-  .mega__grid { grid-template-columns: 1fr; gap: 6px; }
-  .mega__item span { display: block; font-size: .7rem; }
+  .mega__grid { grid-template-columns: 1fr; gap: 2px; }
+  .mega__item span { display: block; font-size: .74rem; }
   .filters { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 6px; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
   .filters::-webkit-scrollbar { display: none; }
   .filter { flex: none; }
+  .pager { gap: 6px; margin-top: 28px; }
+  .pager__btn { min-width: 42px; height: 42px; padding: 0 10px; border-radius: 11px; }
+  .pager__btn--nav span { display: none; }
 }
 
 @media (prefers-reduced-motion: reduce) {

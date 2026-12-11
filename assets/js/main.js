@@ -20,7 +20,10 @@
     wa: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.76-1.66-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35z"/><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.87 9.87 0 0 0 4.79 1.22c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm0 18.13a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.19 8.19 0 0 1-1.26-4.37c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.83 2.41a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23z"/></svg>',
     phone: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.6a2 2 0 0 1-.5 2.1L8.1 9.6a16 16 0 0 0 6 6l1.2-1.1a2 2 0 0 1 2.1-.5c.8.3 1.7.5 2.6.6a2 2 0 0 1 1.7 2z"/></svg>',
     check: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>',
-    arrow: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>'
+    arrow: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>',
+    chevronLeft: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>',
+    chevronRight: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>',
+    grid: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.6"/><rect x="14" y="3" width="7" height="7" rx="1.6"/><rect x="3" y="14" width="7" height="7" rx="1.6"/><rect x="14" y="14" width="7" height="7" rx="1.6"/></svg>'
   };
 
   var esc = function (str) {
@@ -370,9 +373,13 @@
     var searchInput = $('#searchInput');
     var countEl = $('#resultCount');
     var emptyEl = $('#emptyState');
+    var pager = $('#pager');
+    var PER_PAGE = 9;
+
     var params = new URLSearchParams(location.search);
     var activeCat = params.get('cat') || 'all';
     var query = (params.get('q') || '').trim();
+    var page = Math.max(1, parseInt(params.get('page') || '1', 10) || 1);
 
     if (filterBar) {
       filterBar.innerHTML = [{ slug: 'all', name: 'All products' }].concat(CATS).map(function (c) {
@@ -388,21 +395,90 @@
       return hay.indexOf(query.toLowerCase()) !== -1;
     }
 
+    function pageButtons(total) {
+      var out = [];
+      if (total <= 7) {
+        for (var i = 1; i <= total; i++) out.push(i);
+        return out;
+      }
+      out.push(1);
+      var start = Math.max(2, page - 1);
+      var end = Math.min(total - 1, page + 1);
+      if (start > 2) out.push('...');
+      for (var j = start; j <= end; j++) out.push(j);
+      if (end < total - 1) out.push('...');
+      out.push(total);
+      return out;
+    }
+
+    function renderPager(totalPages) {
+      if (!pager) return;
+      if (totalPages < 2) { pager.hidden = true; pager.innerHTML = ''; return; }
+      pager.hidden = false;
+      var html = '<button class="pager__btn pager__btn--nav" type="button" data-page="' + (page - 1) + '"' +
+        (page === 1 ? ' disabled' : '') + ' aria-label="Previous page">' + ICON.chevronLeft + '<span>Prev</span></button>';
+      pageButtons(totalPages).forEach(function (n) {
+        html += n === '...'
+          ? '<span class="pager__dots">…</span>'
+          : '<button class="pager__btn' + (n === page ? ' is-active' : '') + '" type="button" data-page="' + n + '"' +
+            (n === page ? ' aria-current="page"' : '') + '>' + n + '</button>';
+      });
+      html += '<button class="pager__btn pager__btn--nav" type="button" data-page="' + (page + 1) + '"' +
+        (page === totalPages ? ' disabled' : '') + ' aria-label="Next page"><span>Next</span>' + ICON.chevronRight + '</button>';
+      pager.innerHTML = html;
+    }
+
     function render() {
       var list = PRODUCTS.filter(matches);
-      grid.innerHTML = list.map(productCard).join('');
+      var totalPages = Math.max(1, Math.ceil(list.length / PER_PAGE));
+      if (page > totalPages) page = totalPages;
+      var start = (page - 1) * PER_PAGE;
+      var visible = list.slice(start, start + PER_PAGE);
+
+      grid.innerHTML = visible.map(productCard).join('');
       hydrateWhatsAppLinks(grid);
       if (emptyEl) emptyEl.hidden = list.length !== 0;
+
       if (countEl) {
-        countEl.innerHTML = list.length
-          ? 'Showing <b>' + list.length + '</b> of <b>' + PRODUCTS.length + '</b> products' +
-            (activeCat !== 'all' ? ' in <b>' + esc(categoryName(activeCat)) + '</b>' : '')
-          : 'No matching products';
+        if (!list.length) {
+          countEl.innerHTML = 'No matching products';
+        } else if (totalPages > 1) {
+          countEl.innerHTML = 'Showing <b>' + (start + 1) + '–' + (start + visible.length) + '</b> of <b>' +
+            list.length + '</b> products' +
+            (activeCat !== 'all' ? ' in <b>' + esc(categoryName(activeCat)) + '</b>' : '') +
+            ' · page <b>' + page + '</b> of <b>' + totalPages + '</b>';
+        } else {
+          countEl.innerHTML = 'Showing <b>' + list.length + '</b> of <b>' + PRODUCTS.length + '</b> products' +
+            (activeCat !== 'all' ? ' in <b>' + esc(categoryName(activeCat)) + '</b>' : '');
+        }
       }
+
+      renderPager(totalPages);
+
       $$('.product', grid).forEach(function (el, i) {
         el.style.transitionDelay = (i % 3) * 55 + 'ms';
         requestAnimationFrame(function () { el.classList.add('is-visible'); });
       });
+    }
+
+    function syncUrl() {
+      try {
+        var url = new URL(location.href);
+        if (activeCat === 'all') url.searchParams.delete('cat');
+        else url.searchParams.set('cat', activeCat);
+        if (page > 1) url.searchParams.set('page', page);
+        else url.searchParams.delete('page');
+        if (query) url.searchParams.set('q', query);
+        else url.searchParams.delete('q');
+        history.replaceState(null, '', url);
+      } catch (err) { /* ignores file:// contexts */ }
+    }
+
+    function scrollToTop() {
+      if (!grid) return;
+      var top = grid.getBoundingClientRect().top + (window.pageYOffset || 0) - 100;
+      try { window.scrollTo({ top: top, behavior: 'smooth' }); }
+      catch (err) { window.scrollTo(0, top); }
     }
 
     if (filterBar) {
@@ -410,14 +486,23 @@
         var btn = e.target.closest('.filter');
         if (!btn) return;
         activeCat = btn.getAttribute('data-cat');
+        page = 1;
         $$('.filter', filterBar).forEach(function (b) { b.classList.toggle('is-active', b === btn); });
         render();
-        try {
-          var url = new URL(location.href);
-          if (activeCat === 'all') url.searchParams.delete('cat');
-          else url.searchParams.set('cat', activeCat);
-          history.replaceState(null, '', url);
-        } catch (err) { /* ignores file:// contexts */ }
+        syncUrl();
+      });
+    }
+
+    if (pager) {
+      pager.addEventListener('click', function (e) {
+        var btn = e.target.closest('.pager__btn');
+        if (!btn || btn.disabled) return;
+        var next = parseInt(btn.getAttribute('data-page'), 10);
+        if (!next || next === page) return;
+        page = next;
+        render();
+        syncUrl();
+        scrollToTop();
       });
     }
 
@@ -425,7 +510,7 @@
       var timer;
       searchInput.addEventListener('input', function () {
         clearTimeout(timer);
-        timer = setTimeout(function () { query = searchInput.value.trim(); render(); }, 140);
+        timer = setTimeout(function () { query = searchInput.value.trim(); page = 1; render(); syncUrl(); }, 140);
       });
     }
 
