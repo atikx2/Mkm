@@ -1087,6 +1087,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--line);
 }
+.toolbar--top { padding-top: 18px; padding-bottom: 18px; }
 .toolbar__inner {
   display: flex;
   align-items: center;

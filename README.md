@@ -104,6 +104,7 @@ assets/img/                Photos, logo, favicon, uploads/
   Contact · Order Now.
 * **Mobile drawer (burger):** only the **12 categories** (thumbnail + name + one-line description),
   plus an **All Products** button — Home / Products / About / Contact live in the sticky bottom bar.
+* **Catalogue page:** opens straight into the toolbar + grid (no page hero); the `<h1>` is screen-reader only so SEO/a11y keep a heading.
 * **Catalogue pagination:** 9 products per page with Prev / page numbers / Next. `?page=3`,
   `?cat=380v-hoist` and `?q=hoist` are all supported and shareable.
 
